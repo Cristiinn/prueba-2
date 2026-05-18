@@ -1,0 +1,2 @@
+git config --global user.name "Cristiinn"
+git config --global user.email "cri.maturanar@duocuc.cl"
